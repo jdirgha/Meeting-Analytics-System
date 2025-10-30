@@ -1,0 +1,43 @@
+# Meeting Analytics System - Backend Requirements
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+websockets==12.0
+
+# Database
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Audio Processing & Transcription
+openai-whisper==20231117
+ffmpeg-python==0.2.0
+pydub==0.25.1
+
+# NLP & Topic Modeling
+bertopic==0.16.0
+sentence-transformers==2.3.1
+scikit-learn==1.4.0
+umap-learn==0.5.5
+hdbscan==0.8.33
+
+# Text Processing
+nltk==3.8.1
+spacy==3.7.2
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+requests==2.31.0
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# Testing (optional)
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0
+

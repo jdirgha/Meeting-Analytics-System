@@ -1,0 +1,15 @@
+# Meeting Analytics System - Dashboard Requirements
+
+# Dashboard Framework
+streamlit==1.30.0
+
+# Data Visualization
+plotly==5.18.0
+pandas==2.2.0
+
+# API Communication
+requests==2.31.0
+
+# Utilities
+python-dotenv==1.0.0
+
